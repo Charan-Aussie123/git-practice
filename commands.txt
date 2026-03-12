@@ -1,0 +1,6 @@
+Git Commands Learned:
+git init
+git status
+git add
+git commit
+
